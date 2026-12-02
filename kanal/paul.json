@@ -1,11 +1,11 @@
 {
-  "version": "0.1.986",
-  "notes": "Sunny 0.1.986",
-  "pub_date": "2026-12-02T18:16:10.855Z",
+  "version": "0.1.987",
+  "notes": "Sunny 0.1.987",
+  "pub_date": "2026-12-02T18:52:12.423Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFh1cFhjcXQ1SEx1Y3Bpb0VrRkg2cXRhdCtVQnpTSlFIWk82UzgyWHRXYmJ1S3dpZXpXRTZCOG5FREVJRWZTdFZDM01oRXVOZnN5dUNjeVlDaHBjVDNPRUZtdExvWWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM1MzYyCWZpbGU6U3VubnktU2lkZS1VcC0wLjEuOTg2LmFwcC50YXIuZ3oKNHJCUkF1ak0rTGVheVpJN1hCVk8wNGlXUXIxYlIrNkFFZVFsT3U4Y3ZsckNzekRmaTBMMTJXSlBJaXJOQkZWWGJoakpDQ25iRndYVkYrd09CaXNTRFE9PQo=",
-      "url": "https://github.com/Lanzelot13/sunny-releases/releases/download/v0.1.986/Sunny-Side-Up-0.1.986.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFh1cFhjcXQ1SEZtZFNTTXFHaTMydDdwMkx5OWk3MEtFZWlKTWlWNmZvL3c4NFdvZG0xVDV6RSsxeUlDeHJKdjBQY3lEQnVLTEVUZ0doWlJQS2pZZHowTE9SSXh2Y2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM3NTI0CWZpbGU6U3VubnktU2lkZS1VcC0wLjEuOTg3LmFwcC50YXIuZ3oKekd0Z2VxemFERXZxLzRlQy93UXJaa1pSMWpPK2JrWjNrNFZZOGV2WXVCUkJqOWsybDU3THdiUkhIVjdEQkt3NERBcFpzS01jRGVMeVZqcDVnL09MQkE9PQo=",
+      "url": "https://github.com/Lanzelot13/sunny-releases/releases/download/v0.1.987/Sunny-Side-Up-0.1.987.app.tar.gz"
     }
   },
   "fassungen": [
@@ -26,11 +26,18 @@
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFh1cFhjcXQ1SEx1Y3Bpb0VrRkg2cXRhdCtVQnpTSlFIWk82UzgyWHRXYmJ1S3dpZXpXRTZCOG5FREVJRWZTdFZDM01oRXVOZnN5dUNjeVlDaHBjVDNPRUZtdExvWWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM1MzYyCWZpbGU6U3VubnktU2lkZS1VcC0wLjEuOTg2LmFwcC50YXIuZ3oKNHJCUkF1ak0rTGVheVpJN1hCVk8wNGlXUXIxYlIrNkFFZVFsT3U4Y3ZsckNzekRmaTBMMTJXSlBJaXJOQkZWWGJoakpDQ25iRndYVkYrd09CaXNTRFE9PQo=",
       "url": "https://github.com/Lanzelot13/sunny-releases/releases/download/v0.1.986/Sunny-Side-Up-0.1.986.app.tar.gz",
       "pub_date": "2026-12-02T18:16:10.855Z"
+    },
+    {
+      "version": "0.1.987",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFh1cFhjcXQ1SEZtZFNTTXFHaTMydDdwMkx5OWk3MEtFZWlKTWlWNmZvL3c4NFdvZG0xVDV6RSsxeUlDeHJKdjBQY3lEQnVLTEVUZ0doWlJQS2pZZHowTE9SSXh2Y2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM3NTI0CWZpbGU6U3VubnktU2lkZS1VcC0wLjEuOTg3LmFwcC50YXIuZ3oKekd0Z2VxemFERXZxLzRlQy93UXJaa1pSMWpPK2JrWjNrNFZZOGV2WXVCUkJqOWsybDU3THdiUkhIVjdEQkt3NERBcFpzS01jRGVMeVZqcDVnL09MQkE9PQo=",
+      "url": "https://github.com/Lanzelot13/sunny-releases/releases/download/v0.1.987/Sunny-Side-Up-0.1.987.app.tar.gz",
+      "pub_date": "2026-12-02T18:52:12.423Z"
     }
   ],
   "standen": [
     "0.1.984",
     "0.1.985",
-    "0.1.986"
+    "0.1.986",
+    "0.1.987"
   ]
 }
