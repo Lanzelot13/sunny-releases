@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1004",
-  "notes": "Sunny 0.1.1004",
-  "pub_date": "2026-12-12T18:47:34.155Z",
+  "version": "0.1.1005",
+  "notes": "Sunny 0.1.1005",
+  "pub_date": "2026-12-14T08:17:38.114Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFh1cFhjcXQ1SEZQZjhmN0V0VXhiQks4Mk5kZDRrZjl6aEdiQUgyYVJray9FMHovb28raWlrcDZCT3Y0ci9wSEhDT0dmVEhhVXhPZ0haOFp3UUFhRW9hay9XKytoVFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAxMjQ2CWZpbGU6U3VubnktU2lkZS1VcC0wLjEuMTAwNC5hcHAudGFyLmd6CmhEZmJnOGtHWXAwNzRtcnhiTzRRd0tua1VkblVUOFZydForbGFsUThnZWVYZTVGV3gwQnhKNUxidit0cVlHK1JjTmJibkExZ2ZMeE9zbG1MRGpsMERnPT0K",
-      "url": "https://github.com/Lanzelot13/sunny-releases/releases/download/v0.1.1004/Sunny-Side-Up-0.1.1004.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFh1cFhjcXQ1SENXeWJOQi9iRUVKNXR0MEpwKzl6RElLWWZQRVVZUHZReWlrZDMyMVRTZVFsOFRNd2t1bW9oNHhhaVNlUjhoUW1YajBUbkovbGdaYnp6S2MzSEQyQkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM2MjQ5CWZpbGU6U3VubnktU2lkZS1VcC0wLjEuMTAwNS5hcHAudGFyLmd6CmhnZzBIS21ZM3Q5RjdVeHNhTXJVM2FqSGpRMWdBM3ZUQU90TTFreWFJYjhBNGJJTFR2bklObU1HMUJEVWRvTEJOd2pUaWpmSldzQVFheFlTaWdaaURBPT0K",
+      "url": "https://github.com/Lanzelot13/sunny-releases/releases/download/v0.1.1005/Sunny-Side-Up-0.1.1005.app.tar.gz"
     }
   }
 }
